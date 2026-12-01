@@ -450,11 +450,12 @@
     border-radius: var(--radius-pill); padding: .42rem .85rem; white-space: nowrap;
   }
   .chip-role--lead { border-color: rgba(201,161,90,.55); color: var(--tan); }
-  /* Practices as columns: 3 across, 1 on phones. */
-  #roles .wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(1.25rem, 3vw, 2.25rem); }
+  /* Practices as columns: 4 across, 2 on tablets, 1 on phones. */
+  #roles .wrap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: clamp(1.25rem, 3vw, 2.25rem); }
   #roles .head { grid-column: 1 / -1; }
   #roles .disc { min-width: 0; }
-  @media (max-width: 700px) { #roles .wrap { grid-template-columns: 1fr; } }
+  @media (max-width: 1000px) { #roles .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 600px) { #roles .wrap { grid-template-columns: 1fr; } }
   #roles .chip-role { white-space: normal; }
   .disc--focus { border-top: 2px solid var(--sky); }
   .disc__desc { color: var(--on-navy-dim); font-size: .95rem; max-width: 62ch; margin: -.35rem 0 1rem; }
@@ -768,7 +769,7 @@
       <div class="head reveal">
         <span class="eyebrow">Who we place</span>
         <h2>Our <span class="hl">practices</span></h2>
-        <p class="head__core">Our core: three practices across manufacturing and construction.</p>
+        <p class="head__core">Our core: four practices across manufacturing and construction.</p>
         <p>We also take on select searches outside these areas, case by case.</p>
       </div>
 
@@ -777,6 +778,13 @@
           <h3>Manufacturing &amp; Engineering</h3>
         </div>
         <p class="disc__desc">Manufacturing, process, quality, and design engineers, plus plant managers and operations leaders, for manufacturers and design firms.</p>
+      </div>
+
+      <div class="disc disc--focus reveal">
+        <div class="disc__head">
+          <h3>Industrial Manufacturing Sales</h3>
+        </div>
+        <p class="disc__desc">Sales engineers, account managers, territory and channel sales reps, and sales managers for industrial manufacturers.</p>
       </div>
 
       <div class="disc disc--focus reveal">
