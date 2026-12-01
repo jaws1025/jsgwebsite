@@ -564,10 +564,12 @@
     border-bottom: 1px solid rgba(255,255,255,.12);
   }
   .footer-brand p { margin-top: 1.15rem; font-size: .92rem; max-width: 36ch; color: var(--on-navy-dim); }
-  .footer-brand__tagline {
-    font-family: var(--font-mono); font-size: .66rem; letter-spacing: .08em;
+  .footer-brand { container-type: inline-size; }
+  /* Tagline stays on one line: .8rem, shrinking with the column when it gets narrow. */
+  .footer-brand .footer-brand__tagline {
+    font-family: var(--font-mono); font-size: .8rem; font-size: min(.8rem, 3.4cqi); letter-spacing: .08em;
     text-transform: uppercase; color: var(--sky) !important; margin-top: 1.2rem !important;
-    max-width: none !important; white-space: normal;
+    max-width: none !important; white-space: nowrap;
   }
   .footer-brand__tagline + p { margin-top: .35rem; }
   .footer-col h4 {
@@ -596,8 +598,8 @@
     .footer-grid { grid-template-columns: 1fr 1fr; }
     .footer-brand { grid-column: 1 / -1; }
   }
-  @media (max-width: 460px) { .footer-grid { grid-template-columns: 1fr; gap: 2rem; } }
-  @media (max-width: 380px) { .footer-brand__tagline { white-space: normal; } }
+  @media (max-width: 460px) { .footer-grid { grid-template-columns: 1fr; gap: 2rem; } .footer-brand .footer-brand__tagline { font-size: .68rem; font-size: min(.68rem, 3.4cqi); } }
+  @media (max-width: 380px) { .footer-brand .footer-brand__tagline { white-space: normal; } }
 
   /* ===== Jobs (cream band; cards sit on the darker page tone so they lift off the band) ===== */
   .job-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-bottom: clamp(1.25rem, 3vw, 1.75rem); }
@@ -766,7 +768,7 @@
       <div class="head reveal">
         <span class="eyebrow">Who we place</span>
         <h2>Our <span class="hl">practices</span></h2>
-        <p class="head__core">Our core: five desks across manufacturing and construction.</p>
+        <p class="head__core">Our core: three practices across manufacturing and construction.</p>
         <p>We also take on select searches outside these areas, case by case.</p>
       </div>
 
@@ -779,30 +781,16 @@
 
       <div class="disc disc--focus reveal">
         <div class="disc__head">
-          <h3>Manufacturing Accounting &amp; Finance</h3>
+          <h3>Accounting &amp; Finance</h3>
         </div>
-        <p class="disc__desc">CFOs, controllers, plant controllers, cost accountants, and FP&amp;A for manufacturers.</p>
+        <p class="disc__desc">CFOs, controllers, plant controllers, cost accountants, project accountants, and FP&amp;A for manufacturers and contractors, including construction finance teams who know WIP, job cost, and AIA billing.</p>
       </div>
 
       <div class="disc disc--focus reveal">
         <div class="disc__head">
-          <h3>Construction Accounting &amp; Finance</h3>
+          <h3>Project Management &amp; Preconstruction</h3>
         </div>
-        <p class="disc__desc">CFOs, controllers, and project accountants who know WIP, job cost, and AIA billing, for contractors.</p>
-      </div>
-
-      <div class="disc disc--focus reveal">
-        <div class="disc__head">
-          <h3>Construction Project Management</h3>
-        </div>
-        <p class="disc__desc">Project executives, project managers, assistant PMs, project engineers, and superintendents for contractors and builders.</p>
-      </div>
-
-      <div class="disc disc--focus reveal">
-        <div class="disc__head">
-          <h3>Construction Preconstruction</h3>
-        </div>
-        <p class="disc__desc">Directors of preconstruction, precon managers, chief estimators, and estimators for contractors and builders.</p>
+        <p class="disc__desc">Project executives, project managers, assistant PMs, project engineers, and superintendents, plus directors of preconstruction, precon managers, chief estimators, and estimators, for contractors and builders.</p>
       </div>
 
     </div>
