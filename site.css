@@ -142,3 +142,7 @@ label.f{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:60
 .role-list .chips{display:flex;flex-wrap:wrap;gap:6px}
 .rl-more{margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;font-weight:600}
 .rl-more a{color:var(--gold)}.rl-more a:hover{color:var(--cream)}
+
+/* logo */
+.logo{width:214px;height:auto}
+@media (max-width:900px){.logo{width:172px}}
